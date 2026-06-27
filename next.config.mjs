@@ -61,6 +61,8 @@ const nextConfig = {
     // Disable remote patterns
     remotePatterns: [],
   },
+  // Export configuration
+  output: "export",
 };
 
 export default nextConfig;
